@@ -1,0 +1,38 @@
+<aiml version="1.0">
+
+  <category>
+    <pattern>PAYMENT FAILED</pattern>
+    <template>Sorry about that. Payment failures are usually temporary bank-side issues. Could you try again, or share the transaction ID so I can look into it?</template>
+  </category>
+
+  <category>
+    <pattern>MY PAYMENT DID NOT GO THROUGH</pattern>
+    <template><srai>PAYMENT FAILED</srai></template>
+  </category>
+
+  <category>
+    <pattern>* PAYMENT FAILED *</pattern>
+    <template><srai>PAYMENT FAILED</srai></template>
+  </category>
+
+  <category>
+    <pattern>I WAS CHARGED TWICE</pattern>
+    <template>I'm sorry for the inconvenience. Duplicate charges are usually reversed automatically within 3-5 business days. Could you share the transaction ID so I can flag it for review?</template>
+  </category>
+
+  <category>
+    <pattern>DOUBLE CHARGED</pattern>
+    <template><srai>I WAS CHARGED TWICE</srai></template>
+  </category>
+
+  <category>
+    <pattern>WHICH PAYMENT METHODS DO YOU ACCEPT</pattern>
+    <template>We accept credit/debit cards, UPI, net banking, and popular wallets.</template>
+  </category>
+
+  <category>
+    <pattern>* PAYMENT METHODS *</pattern>
+    <template><srai>WHICH PAYMENT METHODS DO YOU ACCEPT</srai></template>
+  </category>
+
+</aiml>

@@ -1,0 +1,48 @@
+<aiml version="1.0">
+
+  <category>
+    <pattern>I HAVE A COMPLAINT</pattern>
+    <template>I'm sorry to hear you're facing an issue. Please tell me more about what happened so I can help or escalate it.</template>
+  </category>
+
+  <category>
+    <pattern>* COMPLAINT *</pattern>
+    <template><srai>I HAVE A COMPLAINT</srai></template>
+  </category>
+
+  <category>
+    <pattern>THIS IS NOT WORKING</pattern>
+    <template>Sorry for the trouble. Could you describe the issue in a bit more detail so I can help?</template>
+  </category>
+
+  <category>
+    <pattern>* NOT WORKING *</pattern>
+    <template><srai>THIS IS NOT WORKING</srai></template>
+  </category>
+
+  <category>
+    <pattern>I AM UNHAPPY WITH THE SERVICE</pattern>
+    <template>I'm really sorry to hear that. Your feedback matters, could you share more details so we can make this right?</template>
+  </category>
+
+  <category>
+    <pattern>TALK TO A HUMAN</pattern>
+    <template>Sure, connecting you to a human support agent now. Please hold on.</template>
+  </category>
+
+  <category>
+    <pattern>I WANT TO SPEAK TO AN AGENT</pattern>
+    <template><srai>TALK TO A HUMAN</srai></template>
+  </category>
+
+  <category>
+    <pattern>* HUMAN AGENT *</pattern>
+    <template><srai>TALK TO A HUMAN</srai></template>
+  </category>
+
+  <category>
+    <pattern>ESCALATE THIS</pattern>
+    <template><srai>TALK TO A HUMAN</srai></template>
+  </category>
+
+</aiml>

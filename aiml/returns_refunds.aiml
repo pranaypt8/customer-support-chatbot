@@ -1,0 +1,43 @@
+<aiml version="1.0">
+
+  <category>
+    <pattern>RETURN</pattern>
+    <template>I can help you start a return. Could you tell me the order ID and reason for the return?</template>
+  </category>
+
+  <category>
+    <pattern>I WANT TO RETURN *</pattern>
+    <template><srai>RETURN</srai></template>
+  </category>
+
+  <category>
+    <pattern>HOW DO I RETURN AN ITEM</pattern>
+    <template><srai>RETURN</srai></template>
+  </category>
+
+  <category>
+    <pattern>REFUND</pattern>
+    <template>I understand you'd like a refund. Please share your order ID so I can check its refund eligibility.</template>
+  </category>
+
+  <category>
+    <pattern>I WANT A REFUND</pattern>
+    <template><srai>REFUND</srai></template>
+  </category>
+
+  <category>
+    <pattern>REFUND STATUS</pattern>
+    <template>Refunds are typically processed within 5-7 business days after we receive the returned item. Do you have an order ID for me to check?</template>
+  </category>
+
+  <category>
+    <pattern>WHERE IS MY REFUND</pattern>
+    <template><srai>REFUND STATUS</srai></template>
+  </category>
+
+  <category>
+    <pattern>* EXCHANGE *</pattern>
+    <template>We do support exchanges. Could you share the order ID and which item you'd like to exchange it for?</template>
+  </category>
+
+</aiml>

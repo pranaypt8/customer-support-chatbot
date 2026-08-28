@@ -1,0 +1,63 @@
+<aiml version="1.0">
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Hi there! Welcome to Support Assistant. How can I help you today?</template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template><srai>HELLO</srai></template>
+  </category>
+
+  <category>
+    <pattern>HI THERE</pattern>
+    <template><srai>HELLO</srai></template>
+  </category>
+
+  <category>
+    <pattern>HEY</pattern>
+    <template><srai>HELLO</srai></template>
+  </category>
+
+  <category>
+    <pattern>GOOD MORNING</pattern>
+    <template><srai>HELLO</srai></template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>I'm doing well, thanks for asking! How can I assist you today?</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR NAME</pattern>
+    <template>I'm Support Assistant, your virtual customer support bot.</template>
+  </category>
+
+  <category>
+    <pattern>WHO ARE YOU</pattern>
+    <template><srai>WHAT IS YOUR NAME</srai></template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>You're welcome! Is there anything else I can help you with?</template>
+  </category>
+
+  <category>
+    <pattern>THANKS</pattern>
+    <template><srai>THANK YOU</srai></template>
+  </category>
+
+  <category>
+    <pattern>BYE</pattern>
+    <template>Thanks for reaching out. Have a great day!</template>
+  </category>
+
+  <category>
+    <pattern>GOODBYE</pattern>
+    <template><srai>BYE</srai></template>
+  </category>
+
+</aiml>

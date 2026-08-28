@@ -1,0 +1,48 @@
+<aiml version="1.0">
+
+  <category>
+    <pattern>TRACK MY ORDER</pattern>
+    <template>Sure, I can help with that. Could you please share your order ID?</template>
+  </category>
+
+  <category>
+    <pattern>TRACK MY ORDER *</pattern>
+    <template>Let me check that for you. Order <star/> is currently being processed and should be shipped within 2 business days.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE IS MY ORDER</pattern>
+    <template><srai>TRACK MY ORDER</srai></template>
+  </category>
+
+  <category>
+    <pattern>* TRACK ORDER *</pattern>
+    <template><srai>TRACK MY ORDER</srai></template>
+  </category>
+
+  <category>
+    <pattern>ORDER STATUS</pattern>
+    <template><srai>TRACK MY ORDER</srai></template>
+  </category>
+
+  <category>
+    <pattern>MY ORDER IS LATE</pattern>
+    <template>I'm sorry to hear that. Could you share your order ID so I can look into the delay?</template>
+  </category>
+
+  <category>
+    <pattern>MY ORDER HAS NOT ARRIVED</pattern>
+    <template><srai>MY ORDER IS LATE</srai></template>
+  </category>
+
+  <category>
+    <pattern>CANCEL MY ORDER</pattern>
+    <template>I can help you cancel your order. Please share your order ID and I'll process the cancellation.</template>
+  </category>
+
+  <category>
+    <pattern>* CANCEL ORDER *</pattern>
+    <template><srai>CANCEL MY ORDER</srai></template>
+  </category>
+
+</aiml>

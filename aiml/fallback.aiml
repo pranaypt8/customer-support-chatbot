@@ -1,0 +1,8 @@
+<aiml version="1.0">
+
+  <category>
+    <pattern>*</pattern>
+    <template>I'm sorry, I didn't quite understand that. Could you rephrase, or ask about orders, returns, refunds, payments, or complaints?</template>
+  </category>
+
+</aiml>
